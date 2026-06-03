@@ -1,0 +1,19 @@
+[project]
+name = "cinemaX"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "stripe",
+    "python-dotenv",
+    "sqlalchemy",
+    "pydantic",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "python-multipart",
+    "email-validator",
+    "fastapi-mail"
+]
+
+[tool.vercel]
+entrypoint = "backend.main:app"
