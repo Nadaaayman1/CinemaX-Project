@@ -4,10 +4,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from backend import models, auth
-from backend.database import engine, get_db
-from backend.routes import router
-from backend.email_config import conf
+import models, auth
+from database import engine, get_db
+from routes import router
+from email_config import conf
 
 app = FastAPI(title="CINEMAX API")
 

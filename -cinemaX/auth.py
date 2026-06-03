@@ -5,7 +5,7 @@ from passlib.context import CryptContext
 from fastapi import Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.orm import Session
-from backend import database, models, schemas
+import database, models, schemas
 
 # Secret key to sign JWT tokens
 SECRET_KEY = "YOUR_SECRET_KEY_HERE"  # In production, use a secure secret key

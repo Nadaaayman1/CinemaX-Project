@@ -10,8 +10,8 @@ from fastapi_mail import FastMail, MessageSchema
 from sqlalchemy.orm import Session
 from typing import List
 from datetime import timedelta
-from backend import models, schemas, auth, database
-from backend.email_config import conf
+import models, schemas, auth, database
+from email_config import conf
 
 router = APIRouter()
 
